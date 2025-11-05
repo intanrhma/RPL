@@ -1,0 +1,56 @@
+body {
+  background-color: #f9fff9; /* putih kehijauan lembut */
+  color: #1b4332; /* teks hijau tua */
+  font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+  color: #2d6a4f; /* hijau sedang */
+  font-weight: bold;
+}
+
+/* Tambahan opsional agar tampil lebih seragam */
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 3px solid #2d6a4f;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #2d6a4f !important;
+}
+
+.nav-link:hover {
+  color: #40916c !important;
+}
+
+.table thead {
+  background-color: #95d5b2;
+  color: #1b4332;
+}
+
+.table tbody tr:hover {
+  background-color: #d8f3dc;
+}
+
+.btn-primary {
+  background-color: #2d6a4f;
+  border-color: #2d6a4f;
+}
+
+.btn-primary:hover {
+  background-color: #1b4332;
+  border-color: #1b4332;
+}
+
+.btn-secondary {
+  background-color: #95d5b2;
+  border-color: #95d5b2;
+  color: #1b4332;
+}
+
+.btn-secondary:hover {
+  background-color: #74c69d;
+  border-color: #74c69d;
+  color: #fff;
+}
